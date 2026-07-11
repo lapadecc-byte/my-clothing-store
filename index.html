@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaClo | Minimalist Clothing Store</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', sans-serif; }
+        header { background: #111; color: white; padding: 20px; text-align: center; }
+        .hero { background: #f4f4f4; padding: 40px; text-align: center; margin-bottom: 20px; }
+        .container { max-width: 1000px; margin: auto; padding: 20px; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+        .product-card { border: 1px solid #ddd; padding: 15px; text-align: center; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.05); }
+        .product-card img { max-width: 100%; height: 250px; object-fit: cover; border-radius: 4px; }
+        .product-card h3 { margin: 15px 0 5px; color: #333; }
+        .price { color: #e67e22; font-weight: bold; margin-bottom: 15px; }
+        .btn { background: #111; color: white; padding: 10px 20px; border: none; border-radius: 4px; cursor: pointer; width: 100%; }
+        .btn:hover { background: #333; }
+        footer { text-align: center; padding: 30px; background: #111; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>NOVACLO</h1>
+        <p>Simple. Modern. Everyday Wear.</p>
+    </header>
+
+    <div class="hero">
+        <h2>Summer Essentials Drop</h2>
+        <p>Explore our brand new lightweight collection.</p>
+    </div>
+
+    <div class="container">
+        <div class="grid">
+            <!-- Product 1 -->
+            <div class="product-card">
+                <img src="https://unsplash.com" alt="Classic White Tee">
+                <h3>Classic White Tee</h3>
+                <p class="price">₱499.00</p>
+                <button class="btn" onclick="alert('Added to cart!')">Add to Cart</button>
+            </div>
+            <!-- Product 2 -->
+            <div class="product-card">
+                <img src="https://unsplash.com" alt="Oversized Street Hoodie">
+                <h3>Oversized Hoodie</h3>
+                <p class="price">₱1,299.00</p>
+                <button class="btn" onclick="alert('Added to cart!')">Add to Cart</button>
+            </div>
+            <!-- Product 3 -->
+            <div class="product-card">
+                <img src="https://unsplash.com" alt="Relaxed Fit Denim">
+                <h3>Relaxed Denim Jeans</h3>
+                <p class="price">₱1,499.00</p>
+                <button class="btn" onclick="alert('Added to cart!')">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 NovaClo Store. Built for free.</p>
+    </footer>
+
+</body>
+</html>
